@@ -1,0 +1,15 @@
+@Inventario.API_HostAddress = http://localhost:5013
+
+GET {{Inventario.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+### Agregar un producto
+POST http://localhost:5013/api/productos
+Content-Type: application/json
+
+{
+  "id": 1,
+  "nombre": "Laptop",
+  "cantidad": 10
+}
